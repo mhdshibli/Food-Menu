@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TT Briyani House1</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, serif;
+            background-color: white;
+        }
+
+        
+        .header {
+            background-color: brown;
+            margin: 14px 2.5%;
+            height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 55px;
+            margin: 0;
+        }
+
+        .logo {
+            font-size: 55px;
+            margin-left: 25px;
+        }
+
+        
+        .navigation {
+            text-align: right;
+            margin-right: 45px;
+            margin-top: 10px;
+        }
+
+        .navigation a {
+            margin-left: 20px;
+            color: black;
+        }
+
+       
+        .slogan {
+            text-align: center;
+            margin-top: 12px;
+            font-size: 17px;
+        }
+
+       
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin: 40px auto;
+            max-width: 1200px;
+        }
+
+        .food-card {
+            width: 210px;
+            border: 4px solid brown;
+            border-radius: 20px;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        .food-card img {
+            width: 180px;
+            height: 150px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .food-card p {
+            font-size: 15px;
+            margin: 10px 0;
+        }
+
+        
+        .food-card button {
+            background-color: brown;
+            color: white;
+            border: 2px solid black;
+            padding: 3px 10px;
+            cursor: pointer;
+            margin-top: 8px;
+            font-family: Georgia, serif;
+        }
+
+        .food-card button:hover {
+            background-color: darkred;
+        }
+
+       
+        @media (max-width: 600px) {
+            .header {
+                height: 90px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .logo {
+                font-size: 30px;
+                margin-left: 10px;
+            }
+
+            .container {
+                gap: 20px;
+            }
+
+            .food-card {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>TT Bryani House</h1>
+        <div class="logo">🍲</div>
+    </div>
+
+    <div class="navigation">
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Items</a>
+    </div>
+
+    <div class="slogan">
+        <h3>It's Not Just a Food,It's an Emotion</h3>
+    </div>
+
+    <div class="container">
+
+        <div class="food-card">
+            <img src="images/hyderabadi-chicken-biryani-recipe-in-hindi.jpg">
+            <p>Item : ChickenBriyani</p>
+            <p>Price: ₹120</p>
+            <p>Review : ★★★★★</p>
+            <button onclick="alert('Chicken Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="images/thlsry.jpg">
+            <p>Item : Thalassery Biriyani</p>
+            <p>Price: ₹140</p>
+            <p>Review : ★★★★</p>
+            <button onclick="alert('Dum Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500">
+            <p>Item : EggBriyani</p>
+            <p>Price: ₹100</p>
+            <p>Review : ★★★★★</p>
+            <button onclick="alert('Egg Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500">
+            <p>Item : FishBriyani</p>
+            <p>Price: ₹199</p>
+            <p>Review : ★★★★</p>
+            <button onclick="alert('Fish Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="images/mutton.jpg">
+            <p>Item : MuttonBriyani</p>
+            <p>Price: ₹220</p>
+            <p>Review : ★★★★★</p>
+            <button onclick="alert('Mutton Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="images/beef.jpg">
+            <p>Item : BeefBriyani</p>
+            <p>Price: ₹180</p>
+            <p>Review : ★★★★</p>
+            <button onclick="alert('Beef Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?w=500">
+            <p>Item : VegBriyani</p>
+            <p>Price: ₹100</p>
+            <p>Review : ★★★★</p>
+            <button onclick="alert('Veg Briyani selected!')">Buy Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="images/spcl.webp">
+            <p>Item : SpecialBriyani</p>
+            <p>Price: ₹299</p>
+            <p>Review : ★★★★★</p>
+            <button onclick="alert('Special Briyani selected!')">Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
